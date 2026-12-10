@@ -10,7 +10,9 @@ bool validMountainArray(int arr[], int n){
 int main(){
  int n, arr[10000];
  cin >> n;
- for (int i = 0; i < n; i++) cin >> arr[i];
- if (validMountainArray(arr, n)) cout << "true";
- else cout << "false";
+ for (int i = 0; i < n; i++) 
+  cin >> arr[i];
+ if (validMountainArray(arr, n)) 
+  cout << "true";
+  else cout << "false";
 }
